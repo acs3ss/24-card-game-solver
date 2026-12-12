@@ -24,7 +24,7 @@
   "dependencies": {
     "bootstrap": "^5.3.9",
     "js-combinatorics": "^2.1.4",
-    "vue": "^3.5.45"
+    "vue": "^3.5.47"
   },
   "devDependencies": {
     "@axe-core/playwright": "^4.14.0",
