@@ -31,7 +31,7 @@
     "@fullhuman/postcss-purgecss": "^9.1.0",
     "@playwright/test": "^1.62.1",
     "@testing-library/vue": "^8.1.0",
-    "@vitejs/plugin-vue": "^6.0.10",
+    "@vitejs/plugin-vue": "^6.1.2",
     "@vue/eslint-config-typescript": "^14.9.0",
     "@vue/tsconfig": "^0.9.1",
     "eslint": "^10.16.0",
